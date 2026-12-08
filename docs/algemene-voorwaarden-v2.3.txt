@@ -1,0 +1,256 @@
+Algemene voorwaarden De Website Dokters
+Websiteontwikkeling en DWD Website Care · uitsluitend voor zakelijke opdrachtgevers
+Versie 2.3 · 8 december 2026
+
+De Website Dokters (DWD), eenmanszaak van Rudolf Al Helou, gevestigd in Enschede · KvK 74617079 · btw-id NL002426495B04 · info@dewebsitedokters.nl · dewebsitedokters.nl
+
+In het kort
+
+• Het domein staat op naam van de opdrachtgever en is van de opdrachtgever (artikel 8).
+
+• Na betaling van de eenmalige websiteprijs is de opdrachtgever eigenaar van de website, inclusief de websitecode (artikel 9).
+
+• DWD Website Care kost € 30 per maand exclusief btw, voor hosting, technisch onderhoud en drie kleine aanpassingen per maand (artikel 5).
+
+• Website Care is maandelijks opzegbaar per e-mail (artikel 7). Bij vertrek krijgt de opdrachtgever de verhuiscode van het domein kosteloos en de websitecode voor € 49,99 administratiekosten exclusief btw mee (artikel 8 en 9).
+
+Bij verschil tussen dit overzicht en de artikelen gaan de artikelen voor.
+
+1. Definities
+
+1.1 DWD: De Website Dokters.
+
+1.2 Opdrachtgever: de natuurlijke persoon of rechtspersoon die handelt in de uitoefening van beroep of bedrijf en met DWD een overeenkomst sluit.
+
+1.3 Opdracht: de in het voorstel omschreven websiteontwikkeling en eventuele aanvullende werkzaamheden.
+
+1.4 Website Care: de doorlopende dienst voor hosting, technisch onderhoud en inbegrepen kleine wijzigingen.
+
+1.5 Kleine wijziging: een beperkte aanpassing van bestaande inhoud of opmaak die naar redelijke inschatting van DWD maximaal 15 minuten uitvoerend werk vergt, zoals het wijzigen van een tekst, foto, prijs, openingstijd of contactgegeven.
+
+1.6 Meerwerk: werkzaamheden buiten de overeengekomen scope, buiten het overeengekomen aantal revisierondes, of buiten wat onder Website Care en Kleine wijzigingen valt.
+
+1.7 Websitecode: de bestanden waaruit de website van Opdrachtgever bestaat, zoals HTML, CSS, JavaScript, afbeeldingen en teksten, zoals die specifiek voor Opdrachtgever zijn gemaakt en op de website staan.
+
+1.8 Schriftelijk: per brief, e-mail of via een digitale omgeving die DWD voor opdrachten gebruikt.
+
+2. Toepasselijkheid en totstandkoming
+
+2.1 Deze voorwaarden gelden voor alle aanbiedingen, opdrachten en overeenkomsten tussen DWD en Opdrachtgever.
+
+2.2 DWD stuurt deze voorwaarden vóór de betaling als PDF mee met het voorstel, zodat Opdrachtgever ze kan opslaan en later raadplegen.
+
+2.3 De overeenkomst komt tot stand zodra Opdrachtgever de eerste betaling via de door DWD toegestuurde betaallink succesvol voldoet. DWD vermeldt vóór de betaling duidelijk dat Opdrachtgever met de betaling akkoord gaat met het voorstel en deze voorwaarden. Een ondertekening is niet nodig. De overeenkomst kan ook tot stand komen doordat Opdrachtgever het voorstel Schriftelijk bevestigt.
+
+2.4 Afwijkingen van deze voorwaarden gelden alleen als partijen ze Schriftelijk zijn overeengekomen. Bij strijd tussen het voorstel en deze voorwaarden gaat het voorstel voor.
+
+2.5 Algemene voorwaarden van Opdrachtgever zijn niet van toepassing, tenzij DWD daar Schriftelijk mee instemt.
+
+2.6 DWD bewaart voor bewijsdoeleinden het voorstel, de versie van deze voorwaarden en de betaalgegevens.
+
+3. Websiteontwikkeling
+
+3.1 DWD voert de werkzaamheden uit zoals beschreven in het voorstel.
+
+3.2 Tenzij het voorstel anders vermeldt, omvat de opdracht maximaal vijf pagina's en maximaal twee revisierondes.
+
+3.3 Een revisieronde is één gebundelde feedbackronde, gevolgd door verwerking. Losse verzoeken daarna kunnen als nieuwe revisieronde of als Meerwerk gelden.
+
+3.4 Nieuwe pagina's, een nieuw ontwerp, nieuwe functies, complexe koppelingen, webshops, omvangrijke contentproductie en ander werk buiten de scope zijn Meerwerk. DWD meldt de prijs van Meerwerk vooraf en begint pas na akkoord van Opdrachtgever.
+
+3.5 DWD mag geschikte software, hulpmiddelen en derden inzetten en blijft verantwoordelijk voor het resultaat.
+
+4. Planning
+
+4.1 Een opgegeven oplevertermijn is een streeftermijn en geen fatale termijn, tenzij partijen Schriftelijk anders zijn overeengekomen.
+
+4.2 De planning begint zodra DWD beschikt over de redelijkerwijs benodigde informatie, toegang, materialen en de eerste betaling.
+
+4.3 De planning kan verschuiven door revisies, Meerwerk, vertraagde feedback, ontbrekende informatie, derden, domein- of DNS-wijzigingen of overmacht. DWD meldt een verschuiving zo snel mogelijk.
+
+4.4 Overschrijdt DWD een termijn, dan stelt Opdrachtgever DWD eerst Schriftelijk in gebreke met een redelijke termijn om alsnog op te leveren.
+
+5. DWD Website Care
+
+5.1 Bij iedere nieuwe website hoort DWD Website Care, tenzij het voorstel uitdrukkelijk anders bepaalt.
+
+5.2 Website Care kost € 30 per maand exclusief btw, tenzij het voorstel een ander bedrag noemt. De eenmalige websiteprijs en de prijs van Website Care worden in het voorstel apart vermeld.
+
+5.3 Website Care omvat:
+a. hosting van de website;
+b. redelijk technisch onderhoud, zoals beveiligingsupdates, het SSL-certificaat en het oplossen van technische storingen in de website;
+c. maximaal drie Kleine wijzigingen per kalendermaand.
+
+5.4 Niet gebruikte Kleine wijzigingen vervallen aan het einde van de kalendermaand en zijn niet overdraagbaar of inwisselbaar voor geld.
+
+5.5 Werk dat geen Kleine wijziging is, is Meerwerk. DWD meldt vooraf de prijs en begint pas na akkoord.
+
+6. Hosting en beschikbaarheid
+
+6.1 DWD spant zich in om de website beschikbaar, veilig en technisch bruikbaar te houden binnen de mogelijkheden van de gebruikte infrastructuur.
+
+6.2 Zonder aparte Schriftelijke afspraak garandeert DWD geen ononderbroken beschikbaarheid of een bepaald uptimepercentage.
+
+6.3 Onderhoud, storingen bij leveranciers, cyberincidenten en andere externe omstandigheden kunnen tijdelijke onderbrekingen veroorzaken. DWD herstelt storingen binnen haar invloed zo snel als redelijkerwijs mogelijk.
+
+6.4 DWD bewaart een actuele kopie van de Websitecode. Dit is geen onbeperkt archief van alle eerdere versies, tenzij Schriftelijk anders afgesproken.
+
+7. Looptijd en opzegging van Website Care
+
+7.1 Website Care geldt voor onbepaalde tijd en begint op de datum waarop de overeenkomst tot stand komt, tenzij het voorstel een andere startdatum noemt.
+
+7.2 De eerste maand Website Care wordt samen met de eenmalige websiteprijs gefactureerd. Daarna wordt Website Care per maand vooruit gefactureerd of geïncasseerd.
+
+7.3 Opdrachtgever kan Website Care op elk moment per maand opzeggen door een e-mail te sturen naar info@dewebsitedokters.nl. De opzegging gaat in aan het einde van de lopende, betaalde maand. Er geldt geen minimale looptijd. DWD bevestigt de opzegging binnen vijf werkdagen per e-mail.
+
+7.4 Reeds betaalde maanden worden niet naar rato terugbetaald. Opzegging laat al verschuldigde bedragen en overeengekomen Meerwerk onverlet.
+
+7.5 Na de einddatum stoppen hosting, onderhoud en inbegrepen wijzigingen. Vóór de einddatum ontvangt Opdrachtgever de Websitecode en, als het domein via DWD loopt, de verhuiscode van het domein, zoals beschreven in artikel 8.4 en 9.5. Opdrachtgever zorgt zelf voor tijdige voortzetting bij een andere partij.
+
+8. Domein, DNS en e-mail
+
+8.1 De domeinnaam van de website is en blijft eigendom van Opdrachtgever. Registreert of verhuist DWD een domeinnaam voor Opdrachtgever, dan gebeurt dat op naam van Opdrachtgever als houder (registrant). DWD kan worden vermeld als technisch contact.
+
+8.2 De registratie- en verlengkosten van het domein zijn voor rekening van Opdrachtgever, tenzij het voorstel vermeldt dat ze bij Website Care zijn inbegrepen.
+
+8.3 DWD houdt een domeinnaam nooit vast als zekerheid voor een betaling, ook niet bij een betalingsachterstand.
+
+8.4 Op verzoek van Opdrachtgever verstrekt DWD binnen vijf werkdagen kosteloos de verhuiscode (token) van het domein en werkt DWD mee aan de verhuizing naar een registrar naar keuze. Kosten van de nieuwe registrar zijn voor Opdrachtgever.
+
+8.5 Normale DNS-instellingen die nodig zijn voor de door DWD beheerde website vallen onder Website Care. DNS-werk voor externe e-mail, voor diensten van derden of voor een verhuizing naar een andere partij, verder dan het verstrekken van de verhuiscode, is Meerwerk: € 75 exclusief btw per standaardwijziging.
+
+8.6 E-mailboxen, e-mailhosting en mailboxmigratie zijn niet inbegrepen, tenzij Schriftelijk overeengekomen. Een standaard mailboxmigratie kost € 75 exclusief btw per mailbox, met een minimum van € 150 exclusief btw per opdracht.
+
+8.7 DNS-verwerking en verhuistijden bij externe partijen vallen buiten de invloed van DWD.
+
+9. Eigendom van de website en de websitecode
+
+9.1 Opdrachtgever behoudt alle rechten op eigen logo's, teksten, foto's en merken die hij aanlevert.
+
+9.2 Zodra Opdrachtgever de eenmalige websiteprijs volledig heeft betaald, draagt DWD alle intellectuele-eigendomsrechten, waaronder het auteursrecht, op de website en de Websitecode over aan Opdrachtgever. Dit omvat het ontwerp, de opmaak, de code en de teksten en beelden die DWD specifiek voor Opdrachtgever heeft gemaakt. Opdrachtgever wordt daarmee eigenaar van de website en mag deze vrij gebruiken, wijzigen, laten aanpassen door derden en verhuizen, met inachtneming van artikel 9.6.
+
+9.3 Zoals de Auteurswet vereist, wordt de overdracht geleverd bij akte. DWD stuurt Opdrachtgever binnen vijf werkdagen na volledige betaling van de eenmalige websiteprijs een door DWD ondertekende akte van overdracht per e-mail, volgens het model in de bijlage. Opdrachtgever hoeft daarvoor niets te ondertekenen; met de betaling aanvaardt Opdrachtgever de overdracht.
+
+9.4 Zit er in de website standaardsoftware of materiaal van derden, zoals open-source code, lettertypen of stockbeelden, dan gelden de licentievoorwaarden van die derden. DWD gebruikt alleen materiaal dat Opdrachtgever onder die voorwaarden kosteloos en blijvend in de website mag houden, en meldt het Schriftelijk als dat voor een onderdeel niet zo is. Algemene hulpmiddelen van DWD die niet in de website zelf zitten, zoals interne tools en automatiseringen, blijven van DWD.
+
+9.5 Op verzoek levert DWD binnen tien werkdagen een volledige kopie van de Websitecode, ook bij beëindiging van Website Care. Hiervoor rekent DWD € 49,99 administratiekosten exclusief btw per levering. Het installeren en werkend inrichten van de website bij een andere partij is Meerwerk; een standaard website-migratie door DWD kost € 1.000 exclusief btw.
+
+9.6 DWD plaatst in de footer van de website een kleine vermelding, zoals "Gemaakt door De Website Dokters", met een link naar dewebsitedokters.nl. Opdrachtgever laat deze vermelding blijvend staan, ook na beëindiging van Website Care en ook als de website elders wordt gehost of door een derde wordt aangepast. Opdrachtgever mag de plaats en opmaak van de vermelding aanpassen, zolang deze zichtbaar en leesbaar blijft en de link werkt. Wil Opdrachtgever de vermelding laten verwijderen, dan kan dat eenmalig worden afgekocht voor € 99 exclusief btw. Na betaling bevestigt DWD Schriftelijk dat de verplichting uit dit artikel vervalt.
+
+9.7 DWD mag de website, na oplevering, noemen en tonen als voorbeeld van haar werk, tenzij Opdrachtgever daar Schriftelijk bezwaar tegen maakt.
+
+9.8 Opdrachtgever staat ervoor in dat hij aangeleverd materiaal mag gebruiken en vrijwaart DWD voor aanspraken van derden die rechtstreeks voortvloeien uit dat materiaal.
+
+10. Medewerking en oplevering
+
+10.1 Opdrachtgever levert tijdig juiste informatie, materialen, toegang en feedback.
+
+10.2 Reageert Opdrachtgever veertien kalenderdagen na een Schriftelijk verzoek niet, dan mag DWD de werkzaamheden pauzeren. Na hervatting plant DWD de opdracht opnieuw in.
+
+10.3 Het uitblijven van medewerking geldt niet als annulering en schort de betalingsverplichtingen niet op. Website Care loopt vanaf de startdatum door, ook als de livegang daardoor later is.
+
+10.4 DWD meldt wanneer de website klaar is voor beoordeling. Afwijkingen van de afgesproken scope meldt Opdrachtgever bij voorkeur binnen vijf werkdagen. DWD herstelt zulke afwijkingen kosteloos.
+
+11. Prijzen en betaling
+
+11.1 Alle prijzen zijn exclusief btw, tenzij anders vermeld.
+
+11.2 De eenmalige websiteprijs, de prijs van Website Care en eventuele andere kosten staan in het voorstel.
+
+11.3 De betaaltermijn is veertien dagen na factuurdatum, tenzij de factuur een andere termijn noemt.
+
+12. Te late betaling
+
+12.1 Is een factuur na de vervaldatum niet betaald, dan stuurt DWD een herinnering met een termijn van zeven kalenderdagen. Aan deze herinnering zijn geen kosten verbonden.
+
+12.2 Is daarna nog niet betaald, dan is Opdrachtgever in verzuim en is de wettelijke handelsrente (artikel 6:119a BW) verschuldigd vanaf de vervaldatum. DWD stuurt dan een laatste aanmaning met een termijn van zeven kalenderdagen.
+
+12.3 Blijft betaling ook daarna uit, dan is Opdrachtgever buitengerechtelijke incassokosten verschuldigd volgens de wettelijke staffel (Besluit vergoeding voor buitengerechtelijke incassokosten), met een minimum van € 40.
+
+12.4 Na het verstrijken van de laatste termijn mag DWD Website Care opschorten, waaronder hosting, en de website tijdelijk offline halen tot alles is betaald. De rechten van Opdrachtgever op het domein (artikel 8) blijven onverlet; de overdracht van de Websitecode (artikel 9) vindt plaats na volledige betaling van de eenmalige websiteprijs.
+
+12.5 Bij heractivatie na opschorting kan DWD redelijke technische kosten rekenen, met een maximum van € 75 exclusief btw.
+
+13. Annulering van de websiteopdracht
+
+13.1 Annuleert Opdrachtgever de websiteopdracht na bevestiging, dan betaalt Opdrachtgever de werkzaamheden die DWD al heeft verricht, naar rato van de eenmalige websiteprijs, en de kosten die DWD al onomkeerbaar bij derden heeft gemaakt.
+
+13.2 Annulering van de websiteopdracht is niet automatisch een opzegging van Website Care. Website Care wordt opgezegd volgens artikel 7.3.
+
+14. Prijswijziging Website Care
+
+14.1 DWD mag de prijs van Website Care hoogstens één keer per kalenderjaar aanpassen en meldt dit minimaal 30 dagen vooraf per e-mail.
+
+14.2 De nieuwe prijs geldt alleen voor toekomstige maanden. Opdrachtgever kan Website Care vóór de ingangsdatum opzeggen volgens artikel 7.3.
+
+15. Derden en resultaten
+
+15.1 DWD mag leveranciers inzetten voor onder meer hosting, domeinregistratie, analyse, e-mail en betalingen. Daarvoor kunnen aanvullende voorwaarden van die leveranciers gelden.
+
+15.2 DWD garandeert geen bepaalde positie in Google, hoeveelheid bezoekers, aanvragen, omzet of ander commercieel resultaat.
+
+16. Aansprakelijkheid
+
+16.1 DWD is alleen aansprakelijk voor directe schade die het gevolg is van een toerekenbare tekortkoming.
+
+16.2 De aansprakelijkheid van DWD is per gebeurtenis, of reeks samenhangende gebeurtenissen, beperkt tot het bedrag dat Opdrachtgever in de twaalf maanden vóór de gebeurtenis aan DWD heeft betaald voor de opdracht en Website Care samen.
+
+16.3 DWD is niet aansprakelijk voor indirecte schade, zoals gevolgschade, gederfde winst, gemiste omzet of reputatieschade.
+
+16.4 De beperkingen in dit artikel gelden niet bij opzet of bewuste roekeloosheid van DWD of haar leidinggevenden, en niet voor zover de wet een beperking verbiedt.
+
+17. Overmacht
+
+17.1 Een partij hoeft een verplichting niet na te komen zolang een omstandigheid buiten haar redelijke invloed dat verhindert, zoals ernstige storingen in infrastructuur of bij essentiële leveranciers, cyberaanvallen of overheidsmaatregelen.
+
+17.2 Duurt overmacht langer dan dertig dagen, dan mag elke partij de overeenkomst voor het getroffen deel Schriftelijk beëindigen, zonder schadevergoeding.
+
+18. Vertrouwelijkheid en privacy
+
+18.1 Partijen houden vertrouwelijke bedrijfsinformatie van elkaar geheim.
+
+18.2 DWD verwerkt persoonsgegevens volgens de AVG en haar privacyverklaring op dewebsitedokters.nl.
+
+18.3 Verwerkt DWD persoonsgegevens namens Opdrachtgever, bijvoorbeeld via een contactformulier op de website, dan sluiten partijen een verwerkersovereenkomst.
+
+19. Wijziging van deze voorwaarden
+
+19.1 Een nieuwe versie van deze voorwaarden geldt niet voor een lopende overeenkomst, tenzij Opdrachtgever daar Schriftelijk mee instemt, of de wijziging de positie van Opdrachtgever niet verslechtert en DWD haar minimaal 30 dagen vooraf per e-mail meldt.
+
+20. Beëindiging bij tekortkoming
+
+20.1 Schiet een partij wezenlijk tekort en is herstel mogelijk, dan stelt de andere partij haar eerst Schriftelijk in gebreke met een redelijke hersteltermijn. Daarna mag de andere partij de overeenkomst geheel of gedeeltelijk ontbinden.
+
+20.2 Al verrichte en betaalde prestaties worden bij ontbinding niet ongedaan gemaakt, voor zover de wet dat toelaat.
+
+21. Toepasselijk recht en geschillen
+
+21.1 Op de overeenkomst is Nederlands recht van toepassing.
+
+21.2 Partijen proberen een geschil eerst samen op te lossen. Lukt dat niet, dan beslist de bevoegde rechter van de rechtbank Overijssel, tenzij de wet een andere rechter aanwijst.
+
+Bijlage: akte van overdracht
+
+Model · overdracht van auteursrechten op een website (artikel 2 Auteurswet). DWD vult deze akte na volledige betaling in, ondertekent hem en stuurt hem per e-mail aan Opdrachtgever.
+
+Partijen
+
+I. De Website Dokters, eenmanszaak van Rudolf Al Helou, gevestigd in Enschede, KvK 74617079 ("DWD");
+
+II. [naam opdrachtgever], gevestigd in [plaats], KvK [nummer] ("Opdrachtgever").
+
+Overwegende dat DWD in opdracht van Opdrachtgever de website (domeinnaam) heeft ontworpen en gebouwd, en dat Opdrachtgever de eenmalige websiteprijs volledig heeft betaald, verklaren het volgende:
+
+(1) DWD draagt hierbij aan Opdrachtgever over, die deze overdracht met zijn betaling heeft aanvaard, alle auteursrechten en andere intellectuele-eigendomsrechten op de hierboven genoemde website, zoals die op de datum van ondertekening online staat. Dit omvat het ontwerp, de opmaak, de Websitecode (HTML, CSS, JavaScript en bijbehorende bestanden) en de teksten en beelden die DWD specifiek voor Opdrachtgever heeft gemaakt.
+
+(2) De overdracht omvat alle bevoegdheden, waaronder openbaarmaken, verveelvoudigen, wijzigen, laten wijzigen door derden en verhuizen, voor alle bestaande en toekomstige vormen van gebruik.
+
+(3) Niet overgedragen worden: materiaal van derden (zoals open-source code, lettertypen en stockbeelden), waarvoor de licenties van die derden gelden, en algemene hulpmiddelen van DWD die niet in de website zelf zitten.
+
+(4) Wijzigingen die DWD later onder Website Care of als Meerwerk aanbrengt, vallen na betaling ook onder deze overdracht.
+
+(5) De overdracht geschiedt onder de voorwaarde dat Opdrachtgever de vermelding "Gemaakt door De Website Dokters" in de footer blijvend laat staan, zoals bepaald in artikel 9.6 van de algemene voorwaarden, tenzij Opdrachtgever de vermelding volgens dat artikel heeft afgekocht. Met inachtneming daarvan mag Opdrachtgever de website vrij wijzigen.
+
+(6) Op deze akte is Nederlands recht van toepassing.
+
+Namens De Website Dokters Rudolf Al Helou, eigenaar Plaats en datum: Enschede, ______________ Handtekening:
